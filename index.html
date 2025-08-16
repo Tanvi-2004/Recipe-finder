@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍽 Recipe Finder</h1>
+    <input type="text" id="search-input" placeholder="Search for recipes...">
+    <button id="favorites-btn">❤️</button>
+  </header>
+  
+
+  <main>
+    <div id="recipes-container" class="cards"></div>
+  </main>
+
+  <div id="recipe-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal" class="close">&times;</span>
+      <h2 id="recipe-title"></h2>
+      <img id="recipe-image" alt="Recipe Image">
+      <h3>Ingredients:</h3>
+      <ul id="recipe-ingredients"></ul>
+      <h3>Instructions:</h3>
+      <p id="recipe-instructions"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
